@@ -1,27 +1,9 @@
-- repo: wakemeops
-  subrepo: terminal
-  binname: grex
-  visiblename: grex
-  version: 1.4.5
-  origversion: 1.4.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: grex
-  visiblename: grex
-  version: 1.4.4
-  origversion: 1.4.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: liguros_stable
+- repo: liguros_develop
   srcname: dev-util/grex
   visiblename: dev-util/grex
-  version: 1.4.5
+  version: 1.4.6
   origversion: null
-  status: outdated
+  status: newest
   summary: A command-line tool and library for generating regular expressions
   maintainers:
     - dev@liguros.net
@@ -35,15 +17,6 @@
     - Unlicense
   categories:
     - dev-util
-- repo: wakemeops
-  subrepo: terminal
-  binname: grex
-  visiblename: grex
-  version: 1.4.2
-  origversion: 1.4.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: altsisyphus
   srcname: grex
   binnames:
@@ -103,7 +76,7 @@
   binname: grex
   visiblename: devel/grex
   version: 1.4.6
-  origversion: 1.4.6_8
+  origversion: 1.4.6_9
   status: newest
   summary: Command-line tool for generating regular expressions from test cases
   maintainers:
@@ -117,6 +90,49 @@
   origversion: null
   status: newest
   summary: Command-line tool for generating regular expressions
+- repo: nix_unstable
+  srcname: grex
+  visiblename: grex
+  version: 1.4.6
+  origversion: null
+  status: newest
+  summary: Command-line tool for generating regular expressions from user-provided test cases
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - falakreyaz@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: grex
+  visiblename: grex
+  version: 1.4.4
+  origversion: 1.4.4-bp156.1.8
+  status: outdated
+  summary: CLI regex generator
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: liguros_stable
+  srcname: dev-util/grex
+  visiblename: dev-util/grex
+  version: 1.4.5
+  origversion: null
+  status: outdated
+  summary: A command-line tool and library for generating regular expressions
+  maintainers:
+    - dev@liguros.net
+  licenses:
+    - Apache-2.0
+    - Apache-2.0-with-LLVM-exceptions
+    - BSD-2
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unlicense
+  categories:
+    - dev-util
 - repo: liguros_stable
   srcname: dev-util/grex
   visiblename: dev-util/grex
@@ -136,34 +152,6 @@
     - Unlicense
   categories:
     - dev-util
-- repo: liguros_develop
-  srcname: dev-util/grex
-  visiblename: dev-util/grex
-  version: 1.4.6
-  origversion: null
-  status: newest
-  summary: A command-line tool and library for generating regular expressions
-  maintainers:
-    - dev@liguros.net
-  licenses:
-    - Apache-2.0
-    - Apache-2.0-with-LLVM-exceptions
-    - BSD-2
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unlicense
-  categories:
-    - dev-util
-- repo: wakemeops
-  subrepo: terminal
-  binname: grex
-  visiblename: grex
-  version: 1.4.1
-  origversion: 1.4.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: liguros_develop
   srcname: dev-util/grex
   visiblename: dev-util/grex
@@ -302,30 +290,6 @@
     - falakreyaz@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
-  srcname: grex
-  visiblename: grex
-  version: 1.4.6
-  origversion: null
-  status: newest
-  summary: Command-line tool for generating regular expressions from user-provided test cases
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - falakreyaz@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: grex
-  visiblename: grex
-  version: 1.4.4
-  origversion: 1.4.4-bp156.1.8
-  status: outdated
-  summary: CLI regex generator
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: grex
@@ -335,7 +299,7 @@
     - grex-debugsource
   visiblename: grex
   version: 1.4.6
-  origversion: 1.4.6-1.5
+  origversion: 1.4.6-1.6
   status: newest
   summary: CLI regex generator
   licenses:
@@ -401,6 +365,42 @@
   version: 1.4.6
   origversion: 1.4.6-1~ops2deb
   status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: grex
+  visiblename: grex
+  version: 1.4.5
+  origversion: 1.4.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: grex
+  visiblename: grex
+  version: 1.4.4
+  origversion: 1.4.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: grex
+  visiblename: grex
+  version: 1.4.2
+  origversion: 1.4.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: grex
+  visiblename: grex
+  version: 1.4.1
+  origversion: 1.4.1-1~ops2deb
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
