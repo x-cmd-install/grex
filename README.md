@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,329 · **Forks**: 198 · **Open issues**: 62 · **Contributors**: 9
+- **Stars**: 8,330 · **Forks**: 197 · **Open issues**: 62 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 177 · **Open PRs**: 15 · **Closed issues**: 51 · **Open issues**: 11 · **Commits**: 445
+- **Releases**: 16 · **Merged PRs**: 177 · **Open PRs**: 14 · **Closed issues**: 51 · **Open issues**: 11 · **Commits**: 445
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 5 | 0 | 3 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 9 | 0 | 3 | 1 |
-| last720d | 2025-01-08 | 1 | 12 | 14 | 6 | 3 | 34 |
+| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 5 | 0 | 3 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 9 | 0 | 3 | 1 |
+| last720d | 2025-01-09 | 1 | 12 | 13 | 6 | 3 | 34 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for grex lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:04Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:30:54Z._
